@@ -54,7 +54,7 @@ ATTRIBUTION.md), cited as published:
 The easy way is the **Praxiteles app**: free demo (one image at a time,
 3 a day, up to 1024 px); **Praxiteles Pro US$9/month** for batch
 folders, full resolution, white/black/colour backgrounds and mask
-export. Email amexsimoes@gmail.com to subscribe.
+export. **Subscribe to Praxiteles Pro (US$9/month):** [Stripe checkout](https://buy.stripe.com/00w7sEfL92lH93PfibbbG0A) or [Payhip](https://payhip.com/b/jJzEp). Your monthly unlock code is emailed after payment.
 
 Developers may use the weights under the MIT Licence, including
 commercially, keeping the copyright and licence notices.
