@@ -1,0 +1,13 @@
+{
+  "name": "praxiteles-lite",
+  "task": "dichotomous-image-segmentation",
+  "parameters": 44400000,
+  "input_size": [1024, 1024],
+  "input_mean": [0.485, 0.456, 0.406],
+  "input_std": [0.229, 0.224, 0.225],
+  "weights_file": "praxiteles-lite.onnx",
+  "weights_bytes": 182853554,
+  "weights_sha256": "6f1c156e26077b8189dc7592d3e282c015cf5e33364cbb2adb2d2e14d70bf506",
+  "license": "MIT",
+  "app": "https://github.com/SimoesCTT/praxiteles-cutout"
+}
